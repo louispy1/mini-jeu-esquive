@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini-jeu d'esquive</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="game-panel" aria-label="Mini-jeu d'esquive">
+        <div class="top-bar">
+          <div>
+            <p class="label">Score</p>
+            <p id="score">0</p>
+          </div>
+
+          <button id="restartButton" type="button">Restart</button>
+        </div>
+
+        <p class="instructions">
+          Utilise les fleches gauche et droite pour esquiver les obstacles.
+          Tu marques 1 point par obstacle evite.
+        </p>
+
+        <div id="gameArea" class="game-area" tabindex="0">
+          <div id="player" class="player"></div>
+          <div id="message" class="message hidden">
+            <strong>Game over</strong>
+            <span>Appuie sur Restart pour rejouer.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
